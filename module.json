@@ -1,15 +1,15 @@
 {
-  "id": "",
-  "title": "",
+  "id": "twin-eidolon",
+  "title": "Twin Eidolon",
   "version": "#{VERSION}#",
   "library": "false",
   "compatibility": {
-    "minimum": "14",
+    "minimum": "13",
     "verified": "14",
     "maximum": "14"
   },
   "flags": {
-    "": {
+    "twin-eidolon": {
       "pf2e-homebrew": {
         "featTraits": {
           "": ""
@@ -20,7 +20,7 @@
       }
     }
   },
-  "description": "",
+  "description": "A homebrew eidolon for the Summoner class in Pathfinder Second Edition, allowing you to play as a pair of twins.",
   "authors": [
     {
       "name": "Teridax68",
@@ -29,9 +29,9 @@
   ],
   "packs": [
     {
-      "name": "",
-      "label": "",
-      "path": "packs/",
+      "name": "twin-eidolon",
+      "label": "Twin Eidolon",
+      "path": "packs/twin-eidolon",
       "type": "Item",
       "system": "pf2e",
       "flags": {}
@@ -44,5 +44,5 @@
   "manifest": "#{MANIFEST}#",
   "download": "#{DOWNLOAD}#",
   "license": "LICENSE",
-  "readme": ""
+  "readme": "https://homebrewery.naturalcrit.com/share/2daB5ImxPuJY"
 }
